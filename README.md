@@ -57,3 +57,18 @@ O percentual da vistoria é calculado pela seguinte fórmula:
 
 ```text
 Percentual = (Pontuação obtida / Pontuação máxima) × 100
+
+## Funcionalidades
+
+O sistema AutoCheck.NET permite:
+
+- Cadastrar veículos para realização da vistoria.
+- Realizar vistorias de carros, motos e caminhões.
+- Registrar itens avaliados como Bom, Regular ou Ruim.
+- Calcular a pontuação obtida na vistoria.
+- Calcular a pontuação máxima possível.
+- Calcular o percentual de aprovação.
+- Classificar o veículo de acordo com o resultado da vistoria.
+- Identificar pendências encontradas.
+- Apresentar recomendações de manutenção.
+- Exibir um relatório com os resultados da vistoria.
