@@ -42,3 +42,18 @@ autocheck-dotnet/
 │
 ├── .gitignore
 └── README.md
+
+## Regras de Pontuação
+
+Cada item da vistoria recebe uma pontuação de acordo com seu status:
+
+- **Bom:** 10 pontos
+- **Regular:** 5 pontos
+- **Ruim:** 0 pontos
+
+A pontuação máxima é calculada considerando a quantidade de itens avaliados.
+
+O percentual da vistoria é calculado pela seguinte fórmula:
+
+```text
+Percentual = (Pontuação obtida / Pontuação máxima) × 100
