@@ -72,3 +72,7 @@ O sistema AutoCheck.NET permite:
 - Identificar pendências encontradas.
 - Apresentar recomendações de manutenção.
 - Exibir um relatório com os resultados da vistoria.
+
+## Vídeo de apresentação
+
+[Assistir ao vídeo do projeto](https://drive.google.com/file/d/1aDRKhMGa6Ju9msCUo8u4p1yilLoUPiWi/view?usp=sharing)
